@@ -28,7 +28,7 @@ make check
 
 JavaScript tests use Node.js's built-in test runner to verify filtering and graph layout. No additional packages need to be installed.
 
-`make check` runs `go vet` and syntax checks for JavaScript and shell scripts. CI runs tests, checks, and builds on macOS / Linux with Go 1.24 / 1.26.
+`make check` runs `go vet` and syntax checks for JavaScript and shell scripts. CI runs tests, checks, and builds on macOS / Linux with Go 1.24 / 1.26 / 1.27.5. Release builds use Go 1.27.5.
 
 ## Build release artifacts
 
